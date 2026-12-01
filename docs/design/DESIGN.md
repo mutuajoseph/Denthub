@@ -1,11 +1,11 @@
 # Basis Theory — Style Reference
-> payment rails in a drafting studio. White technical paper, stacked translucent transaction layers, and one switched-on aqua control define the visual direction.
+> payment rails in a drafting studio. White technical paper, stacked translucent transaction layers, and one switched-on orange control define the visual direction.
 
 **Theme:** light
 
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
-Basis Theory — payment rails in a drafting studio. The interface is a bright white working canvas interrupted by graphite product panels, with electric aqua and acid-lime controls used as precise operational signals rather than ambient decoration. Enormous, tightly tracked Neo Grotesk headlines create compressed, mechanical urgency; compact Inter navigation and explanatory copy keep the surrounding system quiet. Product diagrams float as layered white technical sheets with faint gray construction lines, while dark cards frame code, customer proof, and implementation detail.
+Basis Theory — payment rails in a drafting studio. The interface is a bright white working canvas interrupted by graphite product panels, with soft orange and neutral controls used as precise operational signals rather than ambient decoration. Enormous, tightly tracked Neo Grotesk headlines create compressed, mechanical urgency; compact Inter navigation and explanatory copy keep the surrounding system quiet. Product diagrams float as layered white technical sheets with faint gray construction lines, while dark cards frame code, customer proof, and implementation detail.
 
 ## Tokens — Colors
 
@@ -18,10 +18,10 @@ Basis Theory — payment rails in a drafting studio. The interface is a bright w
 | Steel | `#d4d4d8` | `--color-steel` | Hairline separators, diagram outlines, and subdued borders |
 | Slate | `#71717a` | `--color-slate` | Navigation labels, long-form supporting copy, inactive tabs, and secondary icons |
 | Charcoal | `#3f3f46` | `--color-charcoal` | Emphasized body copy and dense explanatory labels |
-| Aqua Relay | `#94faf0` | `--color-aqua-relay` | Filled conversion buttons, selected use-case markers, and small product-diagram highlights — the cool signal that makes a workflow feel live |
-| Lime Notice | `#d4f796` | `--color-lime-notice` | Full-width announcement strips and occasional lightweight promotional controls — a broad highlighter wash above the restrained header |
-| Volt Lime | `#bff660` | `--color-volt-lime` | Developer-oriented filled buttons and compact product highlights |
-| Signal Sweep | `linear-gradient(90deg, #07cddf 52%, #9eed15 100%)` | `--color-signal-sweep` | Rare horizontal technical accent for connector lines and illustrated signal paths |
+| Soft Orange | `#f07a4d` | `--color-aqua-relay` | Filled conversion buttons, selected use-case markers, and small product-diagram highlights — the brand signal that makes a workflow feel live; white text on the filled button |
+| Neutral Notice | `#f4f4f5` | `--color-lime-notice` | Full-width announcement strips and occasional lightweight promotional controls — a broad highlighter wash above the restrained header |
+| Teal Accent | `#4a9fa3` | `--color-volt-lime` | Secondary diagram and marker accent |
+| Signal Sweep | `linear-gradient(90deg, #4a9fa3 52%, #f07a4d 100%)` | `--color-signal-sweep` | Rare horizontal technical accent for connector lines and illustrated signal paths |
 
 ## Tokens — Typography
 
@@ -140,7 +140,7 @@ Basis Theory — payment rails in a drafting studio. The interface is a bright w
 ### Lime Announcement Strip
 **Role:** Site-wide release notice above the main navigation.
 
-Use a full-width #d4f796 bar with square 0px corners, 8px vertical and 16px horizontal padding. Set the message in 14px/21px Inter 500, #18181b at 80% opacity, centered as one compact line.
+Use a full-width #f4f4f5 bar with square 0px corners, 8px vertical and 16px horizontal padding. Set the message in 14px/21px Inter 500, #18181b at 80% opacity, centered as one compact line.
 
 ### Public Navigation Bar
 **Role:** White top navigation with logo, grouped links, and conversion controls.
@@ -152,10 +152,10 @@ Place on #ffffff with 14px Inter 500 labels in #71717a; use 16px gaps between ut
 
 Use #27272a fill, white 14px Inter 500 text, 12px radius, and 8px 16px padding. Add the observed inset edge: 0 0 0 2px rgba(255, 255, 255, 0.13) inset.
 
-### Aqua Conversion Button
+### Orange Conversion Button
 **Role:** Large filled conversion control for light sections.
 
-Use #94faf0 fill with #18181b 14px Inter 500 text, 16px radius, and 12px 16px 12px 22px padding. Reserve 8px between label and a directional arrow icon.
+Use #f07a4d fill with #18181b 14px Inter 500 text, 16px radius, and 12px 16px 12px 22px padding. Reserve 8px between label and a directional arrow icon.
 
 ### Translucent Secondary Button
 **Role:** Paired secondary control on dark surfaces.
@@ -165,7 +165,7 @@ Use rgba(255, 255, 255, 0.1) fill with white 14px Inter 500 text, 16px radius, a
 ### Volt Documentation Button
 **Role:** Developer-path filled control.
 
-Use #bff660 fill, #18181b 14px Inter 500 text, 12px radius, and 8px 16px padding; do not reuse it for general sales conversion.
+Use #4a9fa3 fill, #18181b 14px Inter 500 text, 12px radius, and 8px 16px padding; do not reuse it for general sales conversion.
 
 ### Hero Capability Row
 **Role:** Inline proof-point list below hero support copy.
@@ -175,12 +175,12 @@ Set three compact items in a horizontal row with 16px gaps. Pair each label with
 ### Use-Case Filter Row
 **Role:** Inline category selector beneath a section introduction.
 
-Use 14px Inter 500 labels with 16px gaps and 8px icon-to-label spacing. Mark the selected item with a small #94faf0 filled icon tile; render unselected labels and icons in #71717a.
+Use 14px Inter 500 labels with 16px gaps and 8px icon-to-label spacing. Mark the selected item with a small #f07a4d filled icon tile; render unselected labels and icons in #71717a.
 
 ### Layered Payment Diagram
 **Role:** Hero and feature visual for payment-routing concepts.
 
-Build contained, overlapping white and #f4f4f5 sheets with 16px corners, thin #d4d4d8 outlines, and sparse technical labels. Float a #27272a central tile above the sheets; use #94faf0 and #bff660 only as tiny route, icon, or partner-logo signals.
+Build contained, overlapping white and #f4f4f5 sheets with 16px corners, thin #d4d4d8 outlines, and sparse technical labels. Float a #27272a central tile above the sheets; use #f07a4d and #4a9fa3 only as tiny route, icon, or partner-logo signals.
 
 ### Cloud Product Card
 **Role:** Light contained product or workflow preview.
@@ -203,15 +203,15 @@ Use an #18181b band with white 56px Neo Grotesk Medium heading and a 32px/41.6px
 - Use #ffffff as the default canvas and #18181b for all large light-theme headings.
 - Set hero display copy in Neo Grotesk Medium 80px/64px, weight 400, with -3.2px tracking.
 - Set major section displays in Neo Grotesk Medium 56px/56px with -2.24px tracking.
-- Use #94faf0 only for filled conversion controls, selected markers, and small live-route accents.
-- Use 16px radius for visual cards and large aqua or translucent buttons.
-- Use 12px radius with 8px 16px padding for compact #27272a and #bff660 header or utility buttons.
+- Use #f07a4d only for filled conversion controls, selected markers, and small live-route accents.
+- Use 16px radius for visual cards and large orange or translucent buttons.
+- Use 12px radius with 8px 16px padding for compact #27272a and #4a9fa3 header or utility buttons.
 - Build small interface rhythm from 4px, 8px, 16px, 24px, and 32px gaps.
 
 ### Don't
-- Do not use #94faf0 as a page background or broad section fill.
+- Do not use #f07a4d as a page background or broad section fill.
 - Do not round cards beyond the 16px card radius or turn every control into a 1000px pill.
-- Do not use #bff660 for sales conversion controls; keep it on documentation and developer routes.
+- Do not use #4a9fa3 for sales conversion controls; keep it on documentation and developer routes.
 - Do not set display headlines in Inter; reserve Neo Grotesk Medium for the 32px, 56px, and 80px display scale.
 - Do not loosen display tracking to normal; keep Neo Grotesk headings between -0.96px and -3.2px tracking.
 - Do not replace fine #d4d4d8 construction lines with heavy borders.
@@ -250,16 +250,16 @@ Quick Color Reference:
 - Steel: #d4d4d8 — Hairline separators, diagram outlines, and subdued borders
 - Slate: #71717a — Navigation labels, long-form supporting copy, inactive tabs, and secondary icons
 - Charcoal: #3f3f46 — Emphasized body copy and dense explanatory labels
-- Aqua Relay: #94faf0 — Filled conversion buttons, selected use-case markers, and small product-diagram highlights — the cool signal that makes a workflow feel live
-- Lime Notice: #d4f796 — Full-width announcement strips and occasional lightweight promotional controls — a broad highlighter wash above the restrained header
-- Volt Lime: #bff660 — Developer-oriented filled buttons and compact product highlights
-- Signal Sweep: linear-gradient(90deg, #07cddf 52%, #9eed15 100%) — Rare horizontal technical accent for connector lines and illustrated signal paths
+- Soft Orange: #f07a4d — Filled conversion buttons, selected use-case markers, and small product-diagram highlights — the brand signal that makes a workflow feel live; white text on the filled button
+- Neutral Notice: #f4f4f5 — Full-width announcement strips and occasional lightweight promotional controls — a broad highlighter wash above the restrained header
+- Teal Accent: #4a9fa3 — Secondary diagram and marker accent
+- Signal Sweep: linear-gradient(90deg, #4a9fa3 52%, #f07a4d 100%) — Rare horizontal technical accent for connector lines and illustrated signal paths
 
-Create a white two-column payment-platform hero: left content uses #18181b Neo Grotesk Medium 80px/64px weight 400 with -3.2px tracking, 14px Inter supporting copy in #71717a, and an #94faf0 conversion button at 16px radius; right side is a layered #ffffff and #f4f4f5 payment diagram with #d4d4d8 outlines.
+Create a white two-column payment-platform hero: left content uses #18181b Neo Grotesk Medium 80px/64px weight 400 with -3.2px tracking, 14px Inter supporting copy in #71717a, and an #f07a4d conversion button at 16px radius; right side is a layered #ffffff and #f4f4f5 payment diagram with #d4d4d8 outlines.
 Create a #18181b implementation section with a 56px/56px Neo Grotesk Medium weight 500 white heading, a #27272a 16px code card, and 14px/21px Chivo Mono code labels.
-Create a use-case introduction on #ffffff with a 56px/56px Neo Grotesk Medium weight 400 #18181b heading, split #3f3f46 and #71717a explanatory paragraphs, then a 14px Inter category row whose selected icon tile is #94faf0.
+Create a use-case introduction on #ffffff with a 56px/56px Neo Grotesk Medium weight 400 #18181b heading, split #3f3f46 and #71717a explanatory paragraphs, then a 14px Inter category row whose selected icon tile is #f07a4d.
 Create a dark testimonial panel on #18181b with a white 56px Neo Grotesk Medium section heading and a 32px/41.6px Inter 500 quote in rgba(255, 255, 255, 0.5).
-Create a compact public header beneath a #d4f796 announcement strip: use #71717a 14px Inter navigation labels, a #27272a 12px-radius button with white text, and #ffffff as the navigation surface.
+Create a compact public header beneath a #f4f4f5 announcement strip: use #71717a 14px Inter navigation labels, a #27272a 12px-radius button with white text, and #ffffff as the navigation surface.
 
 ## Similar Brands
 
@@ -282,11 +282,11 @@ Create a compact public header beneath a #d4f796 announcement strip: use #71717a
   --color-steel: #d4d4d8;
   --color-slate: #71717a;
   --color-charcoal: #3f3f46;
-  --color-aqua-relay: #94faf0;
-  --color-lime-notice: #d4f796;
-  --color-volt-lime: #bff660;
+  --color-aqua-relay: #f07a4d;
+  --color-lime-notice: #f4f4f5;
+  --color-volt-lime: #4a9fa3;
   --color-signal-sweep: #07cddf;
-  --gradient-signal-sweep: linear-gradient(90deg, #07cddf 52%, #9eed15 100%);
+  --gradient-signal-sweep: linear-gradient(90deg, #4a9fa3 52%, #f07a4d 100%);
 
   /* Typography — Font Families */
   --font-sans-serif: 'sans-serif', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -396,9 +396,9 @@ Create a compact public header beneath a #d4f796 announcement strip: use #71717a
   --color-steel: #d4d4d8;
   --color-slate: #71717a;
   --color-charcoal: #3f3f46;
-  --color-aqua-relay: #94faf0;
-  --color-lime-notice: #d4f796;
-  --color-volt-lime: #bff660;
+  --color-aqua-relay: #f07a4d;
+  --color-lime-notice: #f4f4f5;
+  --color-volt-lime: #4a9fa3;
   --color-signal-sweep: #07cddf;
 
   /* Typography */

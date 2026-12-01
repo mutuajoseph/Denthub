@@ -1,5 +1,6 @@
 import { Building2, Globe2, GraduationCap, ShieldCheck, Stethoscope, Users } from "lucide-react";
 import { Link } from "react-router-dom";
+import dentalCare from "../assets/about/dental-care.jpg";
 import Button from "../components/ui/Button";
 
 const FEATURES = [
@@ -66,7 +67,7 @@ export function About() {
 
           <div className="relative mt-12 h-[420px] w-full max-w-[380px] overflow-hidden rounded-card border border-steel shadow-card-cloud lg:mt-0">
             <img
-              src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              src={dentalCare}
               alt="Dentist providing trusted dental care to a patient"
               className="h-full w-full object-cover"
             />

@@ -49,13 +49,11 @@ describe("About", () => {
     expect(jobs).toHaveAttribute("href", "/jobs");
   });
 
-  it("shows the dental care photo", () => {
+  it("shows the local dental care photo", () => {
     renderPage();
 
     const image = screen.getByRole("img", { name: /dentist providing trusted dental care/i });
-    expect(image).toHaveAttribute(
-      "src",
-      expect.stringContaining("images.unsplash.com/photo-1606811971618-4486d14f3f99"),
-    );
+    expect(image).toHaveAttribute("src", expect.stringContaining("dental-care"));
+    expect(image.getAttribute("src")).not.toMatch(/^https?:/);
   });
 });
