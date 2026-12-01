@@ -9,40 +9,67 @@
   --color-steel: #d4d4d8;
   --color-slate: #71717a;
   --color-charcoal: #3f3f46;
-  --color-aqua-relay: #94faf0;
-  /* Hover state of the aqua conversion button (derived, not in DESIGN.md). */
-  --color-aqua-relay-deep: #6bf0e3;
-  --color-lime-notice: #d4f796;
-  --color-volt-lime: #bff660;
-  --color-signal-sweep: #07cddf;
-  --color-signal-sweep-end: #9eed15;
+  --color-aqua-relay: #f07a4d;
+  /* Hover state of the conversion button (derived, not in DESIGN.md). */
+  --color-aqua-relay-deep: #d9663c;
+  --color-orange-accent: #f07a4d;
+  --color-teal-accent: #4a9fa3;
+  --color-lime-notice: #f4f4f5;
+  --color-volt-lime: #4a9fa3;
+  --color-signal-sweep: #4a9fa3;
+  --color-signal-sweep-end: #f07a4d;
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
 
-  /*
-   * The design's neutrals are Tailwind's zinc scale, so slate and gray resolve
-   * to it: every neutral in the app lands on the design palette.
-   */
-  --color-slate-50: var(--color-zinc-50);
-  --color-slate-100: var(--color-zinc-100);
-  --color-slate-200: var(--color-zinc-200);
-  --color-slate-300: var(--color-zinc-300);
-  --color-slate-400: var(--color-zinc-400);
-  --color-slate-500: var(--color-zinc-500);
-  --color-slate-600: var(--color-zinc-600);
-  --color-slate-700: var(--color-zinc-700);
-  --color-slate-800: var(--color-zinc-800);
-  --color-slate-900: var(--color-zinc-900);
-  --color-slate-950: var(--color-zinc-950);
-  --color-gray-50: var(--color-zinc-50);
-  --color-gray-100: var(--color-zinc-100);
-  --color-gray-200: var(--color-zinc-200);
-  --color-gray-300: var(--color-zinc-300);
-  --color-gray-400: var(--color-zinc-400);
-  --color-gray-500: var(--color-zinc-500);
-  --color-gray-600: var(--color-zinc-600);
-  --color-gray-700: var(--color-zinc-700);
-  --color-gray-800: var(--color-zinc-800);
-  --color-gray-900: var(--color-zinc-900);
-  --color-gray-950: var(--color-zinc-950);
+  /* Zinc neutrals shared by slate and gray utilities. */
+  --color-slate-50: #fafafa;
+  --color-slate-100: #f4f4f5;
+  --color-slate-200: #e4e4e7;
+  --color-slate-300: #d4d4d8;
+  --color-slate-400: #a1a1aa;
+  --color-slate-500: #71717a;
+  --color-slate-600: #52525b;
+  --color-slate-700: #3f3f46;
+  --color-slate-800: #27272a;
+  --color-slate-900: #18181b;
+  --color-slate-950: #09090b;
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f4f4f5;
+  --color-gray-200: #e4e4e7;
+  --color-gray-300: #d4d4d8;
+  --color-gray-400: #a1a1aa;
+  --color-gray-500: #71717a;
+  --color-gray-600: #52525b;
+  --color-gray-700: #3f3f46;
+  --color-gray-800: #27272a;
+  --color-gray-900: #18181b;
+  --color-gray-950: #09090b;
+
+  /* Logo-derived orange and teal accents. */
+  --color-orange-50: #fff5ef;
+  --color-orange-100: #ffe8db;
+  --color-orange-200: #ffcdb2;
+  --color-orange-300: #f9ac88;
+  --color-orange-400: #f58e64;
+  --color-orange-500: #f07a4d;
+  --color-orange-600: #d9663c;
+  --color-orange-700: #b8512d;
+  --color-orange-800: #924026;
+  --color-orange-900: #6d301c;
+  --color-amber-50: #fff5ef;
+  --color-amber-100: #ffe8db;
+  --color-amber-200: #ffcdb2;
+  --color-amber-300: #f9ac88;
+  --color-amber-400: #f58e64;
+  --color-amber-500: #f07a4d;
+  --color-amber-600: #d9663c;
+  --color-amber-700: #b8512d;
+  --color-amber-800: #924026;
+  --color-amber-900: #6d301c;
+  --color-amber-950: #18181b;
+  --color-teal-400: #6fb8bb;
+  --color-teal-500: #4a9fa3;
+  --color-teal-600: #3b8589;
 
   /* Type. Inter Tight stands in for Neo Grotesk (commercial). */
   --font-display: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
@@ -76,6 +103,7 @@
   --shadow-card-graphite: 0 0.6px 2.53px -1.25px rgba(0, 0, 0, 0.18), 0 2.29px 9.61px -2.5px
     rgba(0, 0, 0, 0.16), 0 10px 42px -3.75px rgba(0, 0, 0, 0.06);
   --shadow-card-white: 0 2.77px 2.21px rgba(0, 0, 0, 0.02), 0 6.65px 5.32px rgba(0, 0, 0, 0.03);
+  --shadow-glow: 0 0 20px color-mix(in srgb, var(--color-aqua-relay) 20%, transparent);
   --shadow-edge: inset 0 0 0 2px rgba(255, 255, 255, 0.13);
 }
 
@@ -204,19 +232,13 @@
     @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
   }
 
-  /* Faint drafting grid: the "technical paper" the design sits on. */
-  .construction-grid {
-    background-image: linear-gradient(
-        to right,
-        color-mix(in srgb, var(--color-steel) 45%, transparent) 1px,
-        transparent 1px
-      ),
-      linear-gradient(
-        to bottom,
-        color-mix(in srgb, var(--color-steel) 45%, transparent) 1px,
-        transparent 1px
-      );
-    background-size: 48px 48px;
+  .hero-surface {
+    background-color: var(--color-paper);
+    background-image: radial-gradient(
+      ellipse at 30% 50%,
+      color-mix(in srgb, var(--color-aqua-relay) 6%, transparent),
+      transparent 60%
+    );
   }
 
   .card-hover {
@@ -227,7 +249,7 @@
   @media (hover: hover) and (pointer: fine) {
     .card-hover:hover {
       transform: translateY(-2px);
-      box-shadow: var(--shadow-card-cloud);
+      box-shadow: var(--shadow-glow);
     }
   }
 
