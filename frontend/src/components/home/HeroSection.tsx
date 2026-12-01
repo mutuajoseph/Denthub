@@ -15,13 +15,27 @@ const EASE_OUT_EXPO = [0.16, 1, 0.3, 1] as const;
 
 type Capability = { icon: LucideIcon; label: string };
 
+function HeroHeadline({ headline }: { headline: string }) {
+  const parts = headline.split("Dental");
+  if (parts.length === 2) {
+    return (
+      <>
+        {parts[0]}
+        <span className="text-orange-accent">Dental</span>
+        {parts[1]}
+      </>
+    );
+  }
+  return <>{headline}</>;
+}
+
 function CapabilityRow({ items }: { items: Capability[] }) {
   return (
     <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-3" aria-label="What you can do">
       {items.map(({ icon: Icon, label }) => (
         <li key={label} className="flex items-center gap-2 text-sm font-medium text-ink">
           <span
-            className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[5px] bg-graphite"
+            className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[5px] bg-orange-accent"
             aria-hidden="true"
           >
             <Icon className="h-3 w-3 text-paper" strokeWidth={2} />
@@ -110,7 +124,7 @@ function MobileStage({ card, onBook }: { card: HeroCard; onBook: () => void }) {
     <div className="mx-auto mt-12 max-w-md lg:hidden">
       <div className="relative h-[280px]">
         <div
-          className="construction-grid absolute inset-x-0 bottom-0 top-16 rounded-card bg-cloud ring-1 ring-inset ring-steel"
+          className="absolute inset-x-0 bottom-0 top-16 rounded-card bg-cloud ring-1 ring-inset ring-steel"
           aria-hidden="true"
         />
         <Portrait className="absolute bottom-0 right-[14%] h-[280px]" />
@@ -145,7 +159,7 @@ function RoutingDiagram({
     <div className="relative mx-auto h-[540px] w-full max-w-[560px]">
       {/* Back sheet: the drafting paper. */}
       <div
-        className="construction-grid absolute left-2 right-10 top-16 bottom-16 -rotate-[2.5deg] rounded-card bg-cloud ring-1 ring-inset ring-steel"
+        className="absolute left-2 right-10 top-16 bottom-16 -rotate-[2.5deg] rounded-card bg-cloud ring-1 ring-inset ring-steel"
         aria-hidden="true"
       />
 
@@ -227,14 +241,14 @@ export default function HeroSection() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-paper" aria-labelledby="hero-heading">
+    <section className="hero-surface relative overflow-hidden" aria-labelledby="hero-heading">
       <div className="mx-auto grid w-full max-w-7xl items-center gap-14 px-4 pb-16 pt-12 sm:px-6 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:gap-10 lg:px-8 lg:pb-24 lg:pt-20">
         <div className="min-w-0">
           <h1
             id="hero-heading"
             className="max-w-[12ch] font-display text-[2.75rem] font-normal leading-[0.95] tracking-[-0.04em] text-ink sm:text-6xl lg:text-display-hero"
           >
-            {region.heroHeadline}
+            <HeroHeadline headline={region.heroHeadline} />
           </h1>
           <p className="mt-6 max-w-[46ch] text-base leading-[1.5] text-slate sm:text-lg">
             {region.tagline}

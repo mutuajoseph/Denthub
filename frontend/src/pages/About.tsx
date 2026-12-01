@@ -1,5 +1,6 @@
 import { Building2, Globe2, GraduationCap, ShieldCheck, Stethoscope, Users } from "lucide-react";
 import { Link } from "react-router-dom";
+import dentalCare from "../assets/about/dental-care.jpg";
 import Button from "../components/ui/Button";
 
 const FEATURES = [
@@ -64,27 +65,15 @@ export function About() {
             </div>
           </div>
 
-          {/* Decorative panel: the source page hot-linked a remote stock photo, so this
-              keeps the page self-contained and consistent with the rest of the app. */}
-          <div className="mt-12 lg:mt-0">
-            <div className="construction-grid relative h-[420px] w-full max-w-[380px] overflow-hidden rounded-card border border-steel bg-cloud">
-              <div
-                className="absolute left-8 top-10 h-40 w-56 rounded-card border border-steel bg-paper shadow-card-white"
-                aria-hidden="true"
-              />
-              <div
-                className="absolute left-20 top-32 h-40 w-56 rounded-card border border-steel bg-cloud shadow-card-cloud"
-                aria-hidden="true"
-              />
-              <div
-                className="absolute right-8 top-16 h-32 w-40 rounded-card bg-graphite shadow-card-graphite"
-                aria-hidden="true"
-              />
-
-              <div className="absolute bottom-6 left-6 rounded-card bg-paper px-4 py-3 shadow-card-cloud">
-                <p className="text-sm font-semibold text-ink">Trusted Dental Care</p>
-                <p className="text-xs text-slate">Patients first, always</p>
-              </div>
+          <div className="relative mt-12 h-[420px] w-full max-w-[380px] overflow-hidden rounded-card border border-steel shadow-card-cloud lg:mt-0">
+            <img
+              src={dentalCare}
+              alt="Dentist providing trusted dental care to a patient"
+              className="h-full w-full object-cover"
+            />
+            <div className="absolute bottom-6 left-6 rounded-card bg-paper px-4 py-3 shadow-card-cloud">
+              <p className="text-sm font-semibold text-ink">Trusted Dental Care</p>
+              <p className="text-xs text-slate">Patients first, always</p>
             </div>
           </div>
         </div>

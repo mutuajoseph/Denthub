@@ -49,9 +49,11 @@ describe("About", () => {
     expect(jobs).toHaveAttribute("href", "/jobs");
   });
 
-  it("has no remote images, keeping the page self-contained", () => {
-    const { container } = renderPage();
+  it("shows the local dental care photo", () => {
+    renderPage();
 
-    expect(container.querySelector("img")).toBeNull();
+    const image = screen.getByRole("img", { name: /dentist providing trusted dental care/i });
+    expect(image).toHaveAttribute("src", expect.stringContaining("dental-care"));
+    expect(image.getAttribute("src")).not.toMatch(/^https?:/);
   });
 });

@@ -57,26 +57,28 @@ in `theme.css` / `variables.css` / `tokens.json` beside it); product context
 for design work is [`PRODUCT.md`](PRODUCT.md). The UI is **light-only**.
 
 - Tokens live in the `@theme` block of `src/global.css`: `paper`, `ink`,
-  `graphite`, `cloud`, `steel`, `slate`, `charcoal`, `aqua-relay`,
-  `lime-notice`; radii `rounded-link` (4px), `rounded-button` (12px),
-  `rounded-card` (16px); shadows `shadow-card-white|cloud|graphite`,
-  `shadow-edge`; type `text-display-hero|display-section|feature-heading`.
-  A colour that doesn't exist yet becomes a token, never an inline hex.
+  `graphite`, `cloud`, `steel`, `slate`, `charcoal`, `aqua-relay` (soft orange),
+  `orange-accent`, `teal-accent`, `lime-notice`; radii `rounded-link` (4px),
+  `rounded-button` (12px), `rounded-card` (16px); shadows
+  `shadow-card-white|cloud|graphite|glow`, `shadow-edge`; type
+  `text-display-hero|display-section|feature-heading`. Accents are sampled from
+  `src/assets/brand/denthub-logo.png`. A colour that doesn't exist yet becomes a
+  token, never an inline hex.
 - Surfaces step Paper → Cloud → Graphite → Ink. Fonts: Inter Tight for display
   headings (tracking -0.04em), Inter 500 for UI, Chivo Mono only for technical
   data: codes, IDs, prices, and the field labels of diagram sheets. Ordinary
   labels ("Signed in as", "Example") are Inter.
-- **Aqua is the conversion signal**: filled primary buttons, selected markers,
-  and tiny diagram highlights (a route node, the logo tile's dot) only; never a
-  page or section fill, never text or icon colour. Lime is
-  the announcement strip. One aqua conversion button per view.
+- **Soft orange is the conversion signal**: filled primary buttons with white
+  text, selected markers, headline accents, and tiny diagram highlights; never
+  a page or section fill. Teal is the secondary diagram accent, and the
+  announcement strip uses a neutral wash. One orange conversion button per view.
 - Reuse the primitives in `components/ui/` (`Button` variants primary /
   secondary / graphite / translucent, `Card` tones white / cloud / graphite).
   Pills (`rounded-full`) are for status chips only.
 - Headings carry their own weight: no eyebrow or kicker labels above them.
-- The revamp (#11) is complete: the `@theme` block holds the design tokens
-  only. There are no `orange-*`/`gold-*`/`navy-*` classes, no `dark:` variants,
-  and no legacy `hero-bg`/`gold-gradient-text` helpers left in any screen.
+- The revamp (#11) and the logo-palette update keep the `@theme` block the only
+  source of colour: no `gold-*`/`navy-*` classes, no `dark:` variants, and no
+  legacy `hero-bg`/`gold-gradient-text` helpers left in any screen.
 - Animations keep the `prefers-reduced-motion: reduce` kill-switch in
   `global.css`; one authored motion moment per surface.
 
