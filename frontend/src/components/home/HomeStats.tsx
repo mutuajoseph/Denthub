@@ -3,7 +3,7 @@ import { useHomeStats } from "../../hooks/useHome";
 import { useRegion } from "../../hooks/useRegion";
 
 function formatCount(value: number, locale: string): string {
-  return new Intl.NumberFormat(locale).format(value);
+  return new Intl.NumberFormat(locale || undefined).format(value);
 }
 
 /**

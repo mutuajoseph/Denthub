@@ -50,4 +50,21 @@ describe("HomeStats", () => {
     expect(screen.getByText("Counties covered")).toBeInTheDocument();
     expect(screen.getByText("47")).toBeInTheDocument();
   });
+
+  it("renders the figures before a market locale is available", () => {
+    vi.mocked(useRegion).mockReturnValueOnce({
+      locale: "",
+    } as unknown as ReturnType<typeof useRegion>);
+    mockStats({
+      country_code: "KE",
+      clinics_listed: 2400,
+      verified_clinics: 120,
+      specialists: 340,
+      counties_covered: 47,
+    });
+
+    render(<HomeStats />);
+
+    expect(screen.getByText("2,400")).toBeInTheDocument();
+  });
 });
