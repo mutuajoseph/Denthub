@@ -11,6 +11,9 @@
   --color-lime-notice: #f4f4f5;
   --color-volt-lime: #4a9fa3;
   --color-signal-sweep: #07cddf;
+  --color-hero-paper: #fffdf9;
+  --color-hero-grid: rgba(249, 115, 22, 0.055);
+  --color-hero-cell: rgba(255, 237, 213, 0.14);
   --gradient-signal-sweep: linear-gradient(90deg, #07cddf 52%, #9eed15 100%);
 
   /* Typography — Font Families */

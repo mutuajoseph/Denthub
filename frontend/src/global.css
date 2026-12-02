@@ -21,6 +21,11 @@
   --color-success: #22c55e;
   --color-danger: #ef4444;
 
+  /* Home hero wireframe grid (issue #179). */
+  --color-hero-paper: #fffdf9;
+  --color-hero-grid: rgba(249, 115, 22, 0.055);
+  --color-hero-cell: rgba(255, 237, 213, 0.14);
+
   /* Zinc neutrals shared by slate and gray utilities. */
   --color-slate-50: #fafafa;
   --color-slate-100: #f4f4f5;
@@ -233,12 +238,12 @@
   }
 
   .hero-surface {
-    background-color: var(--color-paper);
-    background-image: radial-gradient(
-      ellipse at 30% 50%,
-      color-mix(in srgb, var(--color-aqua-relay) 6%, transparent),
-      transparent 60%
-    );
+    background-color: var(--color-hero-paper);
+    background-image: linear-gradient(to bottom, transparent 75%, var(--color-paper) 100%),
+      linear-gradient(to right, var(--color-hero-grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--color-hero-grid) 1px, transparent 1px),
+      url("data:image/svg+xml,%3Csvg width='640' height='640' viewBox='0 0 640 640' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='160' y='0' width='160' height='160' fill='%23ffedd5' fill-opacity='0.14'/%3E%3Crect x='480' y='160' width='160' height='160' fill='%23ffedd5' fill-opacity='0.14'/%3E%3Crect x='0' y='320' width='160' height='160' fill='%23ffedd5' fill-opacity='0.14'/%3E%3Crect x='320' y='480' width='160' height='160' fill='%23ffedd5' fill-opacity='0.14'/%3E%3C/svg%3E");
+    background-size: 100% 100%, 160px 160px, 160px 160px, 640px 640px;
   }
 
   .card-hover {
